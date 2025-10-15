@@ -1,0 +1,8 @@
+home-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center; 
+  align-items: center; 
+  height: 80vh; /* header aur footer ke beech ka area fill kare */
+  text-align: center;
+}
